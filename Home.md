@@ -50,7 +50,7 @@ Using **jq** makes it more robust. I could **grep** the information out of the j
 
 It would be nice to have the same sort of key like <ALT+Arrow> to cycle through the active workspaces. Even perhaps announcing them (i3-blocks?).
 
-* List of containers
+* _List of containers_
 
 I can dream, can't I?
 
