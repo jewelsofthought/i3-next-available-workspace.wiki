@@ -14,9 +14,9 @@ The default method requires me to check which workspaces are occupied, and then,
 
 ### Solution
 
-To bind a key that would allow me to jump to the first available workspace, or move a container (and then jump) to that workspace. 
+To bind a key that would allow me to jump to the first available workspace, or move a container (and then jump) to that workspace.
 
-I found [i3-next-available-workspace](jytowbridge/i3-next-available-workspace). I had to download **wmctrl**, though I already had **xdotool**. One those dependencies were met, it worked out of the box. It found the minimum available workspace. Well done. 
+I found [i3-next-available-workspace](https://github.com/jytrowbridge/i3-next-available-workspace). I had to download **wmctrl**, though I already had **xdotool**. One those dependencies were met, it worked out of the box. It found the minimum available workspace. Well done. 
 
 ### Problem 1
 
@@ -62,7 +62,7 @@ Like a map of what is happening on the i3-tree.
 
 ### Acknowledgements
 
-Thank you to **jytowbridge** for the inspiration in leading me in the correct direction. 
+Thank you to [@jytrowbridge](https://github.com/jytrowbridge) for the inspiration in leading me in the correct direction. 
 
 ### Final Note
 
