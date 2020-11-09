@@ -1,4 +1,4 @@
-## # The New i3-next-available-workspace.
+## The New i3-next-available-workspace.
 
 Thank you to **jytowbridge** for the inspiration in leading me in the correct direction. 
 
